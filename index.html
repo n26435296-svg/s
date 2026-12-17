@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krossovka do'koni — Original krossovkalar va qulay buyurtma</title>
+  <meta name="description" content="Krossovka do'koni: mashhur brendlar, aniq o'lcham jadvali va chegirmali modellar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 16l3-9 5 4 4-3 4 8v3H4v-3z"/>
+          <path d="M4 19h16"/>
+        </svg>
+        <span data-i18n="brandName">Krossovka do'koni</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link" aria-current="page" data-i18n="navHome">Bosh sahifa</a>
+        <a href="services.html" class="nav-link" data-i18n="navCatalog">Katalog</a>
+        <a href="cart.html" class="nav-link" data-i18n="navCart">Savatcha</a>
+        <a href="contact.html" class="nav-link" data-i18n="navContact">Aloqa</a>
+      </nav>
+
+      <div class="header-actions">
+        <select id="langSelect" class="lang-select" aria-label="Tilni tanlash">
+          <option value="uz">UZ</option>
+          <option value="en">EN</option>
+          <option value="ru">RU</option>
+        </select>
+
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Mavzuni almashtirish">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/>
+          </svg>
+        </button>
+
+        <a href="cart.html" class="icon-btn cart-link" aria-label="Savatcha">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="9" cy="21" r="1"/>
+            <circle cx="20" cy="21" r="1"/>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+
+        <button id="burgerBtn" class="icon-btn burger-btn" type="button" aria-label="Menyuni ochish" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 data-i18n="heroTitle">Qadam tashlang — uslub va qulaylik bilan</h1>
+          <p class="hero-text" data-i18n="heroSubtitle">Mashhur brendlarning original krossovkalari, aniq o'lcham jadvali va mavsumiy chegirmalar bir joyda.</p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary" data-i18n="heroCta">Buyurtma berish</a>
+            <a href="services.html?filter=sale" class="btn btn-outline" data-i18n="heroSale">Chegirmalarni ko'rish</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="https://picsum.photos/seed/sneaker-hero/1200/800" width="1200" height="800" alt="Zamonaviy krossovkalar kolleksiyasi">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Afzalliklar -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="featuresTitle">Nima uchun aynan biz?</h2>
+          <p class="section-subtitle" data-i18n="featuresSubtitle">Har bir buyurtma uchun kafolatlangan sifat va tezkor xizmat.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat1Title">100% original mahsulot</h3>
+            <p data-i18n="feat1Desc">Har bir juft krossovka rasmiy yetkazib beruvchilardan olinadi va sifat nazoratidan o'tadi.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <line x1="7" y1="8" x2="17" y2="8"/>
+                <line x1="7" y1="12" x2="13" y2="12"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat2Title">Aniq o'lcham jadvali</h3>
+            <p data-i18n="feat2Desc">Oyoq uzunligingizga qarab EU, US va CM o'lchamlarini xatosiz tanlashingiz mumkin.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="1" y="3" width="15" height="13"/>
+                <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </div>
+            <h3 data-i18n="feat3Title">Tezkor yetkazib berish</h3>
+            <p data-i18n="feat3Desc">Toshkent bo'ylab 24 soat ichida, viloyatlarga esa 2–3 ish kunida eshigingizgacha yetkazamiz.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FAQ -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="faqTitle">Ko'p beriladigan savollar</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq1Q">O'lcham to'g'ri kelmasa almashtirib bera olasizmi?</summary>
+            <div class="faq-answer" data-i18n="faq1A">Ha, mahsulot kiyilmagan va qutisi butun bo'lsa, 14 kun ichida boshqa o'lchamga bepul almashtirib beramiz.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">To'lovni qanday usullarda amalga oshirish mumkin?</summary>
+            <div class="faq-answer" data-i18n="faq2A">Buyurtma qabul qilinganda naqd pul, shuningdek Humo, Uzcard, Click va Payme orqali to'lash mumkin.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Yetkazib berish qancha vaqt oladi?</summary>
+            <div class="faq-answer" data-i18n="faq3A">Toshkent shahrida 24 soat ichida, O'zbekiston bo'ylab viloyatlarga 2–3 ish kunida yetkaziladi.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Chegirmadagi krossovkalar ham originalmi?</summary>
+            <div class="faq-answer" data-i18n="faq4A">Albatta. Chegirmalar o'tgan mavsum kolleksiyalari yoki oxirgi o'lchamlar qolgani uchun beriladi.</div>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">Buyurtmani qanday kuzatishim mumkin?</summary>
+            <div class="faq-answer" data-i18n="faq5A">Buyurtma tasdiqlangach, menejerimiz siz bilan bog'lanadi va kuryer vaqti haqida SMS orqali xabar beradi.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Aloqa formasi -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="contactFormTitle">Savolingiz bormi? Bizga yozing</h2>
+          <p class="section-subtitle" data-i18n="contactFormSubtitle">Ma'lumotlaringizni qoldiring, 15 daqiqa ichida bog'lanamiz.</p>
+        </div>
+        <form class="form-card js-contact-form" novalidate>
+          <div class="form-group">
+            <label for="homeName" data-i18n="labelName">Ismingiz</label>
+            <input type="text" id="homeName" name="name" class="form-control" required placeholder="Alisher">
+            <span class="form-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="homePhone" data-i18n="labelPhone">Telefon raqamingiz</label>
+            <input type="tel" id="homePhone" name="phone" class="form-control" required placeholder="+998 90 123 45 67">
+            <span class="form-error"></span>
+          </div>
+          <div class="form-group">
+            <label for="homeMessage" data-i18n="labelMessage">Xabar</label>
+            <textarea id="homeMessage" name="message" rows="4" class="form-control" required placeholder="O'lcham yoki model bo'yicha savolingiz..."></textarea>
+            <span class="form-error"></span>
+          </div>
+          <button type="submit" class="btn btn-primary" data-i18n="btnSend">Yuborish</button>
+          <div class="form-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- 5. Manzil -->
+    <section class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-i18n="locationTitle">Bizning manzil</h2>
+        </div>
+        <div class="location-grid">
+          <div class="info-box">
+            <div class="info-row">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <div>
+                <h3 data-i18n="labelAddress">Manzil</h3>
+                <p>Toshkent sh., Shayxontohur tumani, Navoiy ko'chasi 18-uy</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+              <div>
+                <h3 data-i18n="labelHours">Ish vaqti</h3>
+                <p data-i18n="hoursText">Har kuni: 09:00 – 21:00</p>
+              </div>
+            </div>
+            <div class="info-row">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <div>
+                <h3 data-i18n="labelPhoneShort">Telefon</h3>
+                <p><a href="tel:+998712000011">+998 71 200 00 11</a></p>
+              </div>
+            </div>
+          </div>
+          <div class="map-frame">
+            <iframe title="Do'kon xaritasi" src="https://www.openstreetmap.org/export/embed.html?bbox=69.230%2C41.310%2C69.260%2C41.330&amp;layer=mapnik&amp;marker=41.320%2C69.245" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo">
+            <span data-i18n="brandName">Krossovka do'koni</span>
+          </a>
+          <p class="section-subtitle" style="margin-top: 0.75rem;" data-i18n="footerTagline">Ishonchli brendlar va qulay xarid.</p>
+        </div>
+        <div>
+          <h3 data-i18n="footerMenu">Bo'limlar</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="navHome">Bosh sahifa</a></li>
+            <li><a href="services.html" data-i18n="navCatalog">Katalog</a></li>
+            <li><a href="cart.html" data-i18n="navCart">Savatcha</a></li>
+            <li><a href="contact.html" data-i18n="navContact">Aloqa</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-i18n="navContact">Aloqa</h3>
+          <ul class="footer-links">
+            <li><a href="tel:+998712000011">+998 71 200 00 11</a></li>
+            <li>info@krossovka-dokoni.uz</li>
+          </ul>
+          <div class="social-row">
+            <a href="#" class="icon-btn" aria-label="Telegram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 2L11 13"/>
+                <path d="M22 2l-7 20-4-9-9-4 20-7z"/>
+              </svg>
+            </a>
+            <a href="#" class="icon-btn" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> <span data-i18n="brandName">Krossovka do'koni</span>. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
